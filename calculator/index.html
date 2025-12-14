@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="calculator">
+    <!-- <h2>calculator</h2> -->
+    
+    <table border="0" class="table">
+        <!-- <thead>calculator</thead> -->
+        <tr class="input">
+            <td colspan="4" >
+                <input type="digit" id="result" placeholder="0" readonly> 
+                       </td>
+
+        </tr>
+        <tr>
+            <td><button onclick="clickk('%')"class="ok">%</button></td>
+            <td><button onclick="clickk('CA')" class="ok">CA</button></td>
+            <td><button onclick="clickk('C')" class="ok">C</button></td>
+            <td colspan="2"><button onclick="clickk('X')"class="ok">X</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="clickk('7')">7</button></td>
+            <td><button onclick="clickk('8')">8</button></td>
+            <td><button onclick="clickk('9')">9</button></td>
+            <td><button onclick="clickk('/')" class="ok">/</button></button></td>
+            </td>
+        </tr>
+        <tr>
+            <td><button onclick="clickk('4')">4</button></td>
+            <td><button onclick="clickk('5')">5</button></td>
+            <td><button onclick="clickk('6')">6</button></td>
+            <td><button onclick="clickk('*')" class="ok">*</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="clickk('1')">1</button></td>
+            <td><button onclick="clickk('2')">2</button></td>
+            <td><button onclick="clickk('3')">3</button></td>
+            <td><button onclick="clickk('-')" class="ok">-</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="clickk('0')">0</button></td>
+            <td><button onclick="clickk('.')">.</button></td>
+            <td><button onclick="clickk('=')" class="equal">=</button></td>
+            <td><button onclick="clickk('+')" class="ok">+</button></td>
+
+    </table>
+
+</div>
+    
+</body>
+</html>
